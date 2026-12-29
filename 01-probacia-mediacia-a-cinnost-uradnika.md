@@ -194,6 +194,11 @@ Odsek 10 upravuje miestnu príslušnosť pri probácii. Základným kritériom j
 
 Príklad: Obvinený s trvalým pobytom v jednom okrese pracuje a fakticky býva v inom okrese, kde absolvuje aj probačný program. Na jeho žiadosť možno probáciu vykonávať úradníkom v obvode, kde sa skutočne zdržiava, pretože pravidelné osobné stretnutia (§ 2a ods. 1) by inak boli neefektívne.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5To/4/2017](https://www.nsud.sk/data/att/9c0/685485.3b6e42.pdf) — 15. 2. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5To-4-2017.md)
+  > „Konkrétny spôsob ako súdom formulovanú povinnosť podľa § 52 ods. 2, ods. 4 Tr. zák. naplniť, bude preto do veľkej miery závisieť od rozhodnutia probačného a mediačného úradníka, postupujúceho podľa § 2 ods. 1 písm. a) body 1 a 7 a § 3 ods. 1 písm. c) zákona č. 550/2003 Z. z. o probačných a mediačných úradníkoch a o zmene a doplnení niektorých zákonov v znení neskorších predpisov.“
+
 ### § 3a — Vedúci probačný a mediačný úradník
 
 **Znenie predpisu:**
